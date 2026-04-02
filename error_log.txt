@@ -1,0 +1,2 @@
+[2026-04-01 12:52:55] ERROR in fetch_products: ConnectionError — No connection could be made
+[2026-04-01 12:54:20] ERROR in lookup_product: HTTPError — 523 Not Found for product ID 999
